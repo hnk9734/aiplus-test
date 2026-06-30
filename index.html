@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI副収入ロードマップ 無料スタートガイド</title>
+
+  <style>
+    :root {
+      --main: #22aeb9;
+      --main-dark: #178f99;
+      --main-light: #e9fbfc;
+      --accent-red: #ff315d;
+      --accent-orange: #ff7a24;
+      --accent-yellow: #ff9b22;
+      --text: #263f45;
+      --text-light: #49666b;
+      --line: #cdeff1;
+      --bg: #dff7f8;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+      background: linear-gradient(180deg, #d9f6f8 0%, #eefcfd 45%, #d7f4f7 100%);
+      color: var(--text);
+      line-height: 1.9;
+      letter-spacing: 0.03em;
+    }
+
+    .lp-wrapper {
+      width: 100%;
+      max-width: 430px;
+      margin: 0 auto;
+      background: #f7ffff;
+      overflow: hidden;
+      box-shadow: 0 0 30px rgba(34,174,185,0.18);
+    }
+
+    .fv {
+      background:
+        radial-gradient(circle at 85% 18%, rgba(34,174,185,0.26), transparent 30%),
+        linear-gradient(135deg, #b9eef1 0%, #eefdfd 58%, #ffffff 100%);
+      padding: 48px 20px 42px;
+      text-align: center;
+      position: relative;
+    }
+
+    .fv::before {
+      content: "";
+      position: absolute;
+      inset: 14px;
+      border-radius: 28px;
+      border: 1px solid rgba(34,174,185,0.22);
+      pointer-events: none;
+    }
+
+    .fv .label {
+      position: relative;
+      z-index: 1;
+      display: inline-block;
+      background: var(--main);
+      color: #fff;
+      padding: 7px 15px;
+      border-radius: 999px;
+      font-size: 13px;
+      margin-bottom: 18px;
+      font-weight: 800;
+      box-shadow: 0 6px 16px rgba(34,174,185,0.24);
+    }
+
+    .fv h1 {
+      position: relative;
+      z-index: 1;
+      font-size: 30px;
+      line-height: 1.42;
+      margin: 0 0 18px;
+      font-weight: 900;
+      color: var(--text);
+    }
+
+    .fv h1 span {
+      color: var(--main);
+      font-size: 34px;
+    }
+
+    .fv p {
+      position: relative;
+      z-index: 1;
+      font-size: 15px;
+      margin: 0;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .intro {
+      padding: 34px 18px 24px;
+    }
+
+    .section {
+      padding: 24px 18px 44px;
+    }
+
+    .section-title {
+      background: var(--main);
+      color: #fff;
+      text-align: center;
+      padding: 25px 16px;
+      border-radius: 20px;
+      margin: 18px 0 24px;
+      box-shadow: 8px 8px 0 rgba(34,174,185,0.16);
+    }
+
+    .section-title .small {
+      font-size: 15px;
+      opacity: 0.96;
+      margin-bottom: 6px;
+      font-weight: 800;
+    }
+
+    .section-title h2 {
+      font-size: 24px;
+      line-height: 1.48;
+      margin: 0;
+      font-weight: 900;
+    }
+
+    .content-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 24px 18px;
+      box-shadow: 0 8px 24px rgba(34,174,185,0.12);
+    }
+
+    .content-card h3 {
+      font-size: 20px;
+      line-height: 1.6;
+      margin: 28px 0 14px;
+      color: var(--text);
+      font-weight: 900;
+      border-left: 6px solid var(--main);
+      padding-left: 10px;
+    }
+
+    .content-card h3:first-child {
+      margin-top: 0;
+    }
+
+    .content-card p {
+      margin: 0 0 18px;
+      font-size: 15px;
+    }
+
+    .content-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .highlight {
+      background: #e1f8fa;
+      color: var(--main-dark);
+      padding: 3px 6px;
+      font-weight: 800;
+    }
+
+    .toc {
+      background: var(--main-light);
+      border-radius: 18px;
+      padding: 22px 18px;
+      margin-top: 28px;
+      border: 1px solid var(--line);
+      box-shadow: 0 8px 22px rgba(34,174,185,0.1);
+    }
+
+    .toc h3 {
+      text-align: center;
+      margin: 0 0 16px;
+      font-size: 22px;
+      color: var(--text);
+      font-weight: 900;
+    }
+
+    .toc-item {
+      border-bottom: 1px dotted #9edfe4;
+      padding: 13px 0;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .toc-item:last-child {
+      border-bottom: none;
+    }
+
+    .toc-item strong {
+      display: block;
+      color: var(--main);
+      font-size: 14px;
+      margin-bottom: 2px;
+    }
+
+    .cta-area {
+      text-align: center;
+      padding: 28px 16px;
+      background: var(--main-light);
+      border-radius: 20px;
+      margin: 30px 0;
+      border: 1px solid var(--line);
+      box-shadow: 0 8px 22px rgba(34,174,185,0.1);
+    }
+
+    .cta-area p {
+      margin: 0 0 18px;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .cta-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 58px;
+      background: linear-gradient(135deg, var(--accent-red) 0%, var(--accent-orange) 62%, var(--accent-yellow) 100%);
+      color: #fff;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 900;
+      padding: 15px 18px;
+      border-radius: 999px;
+      box-shadow: 0 7px 0 #d95b16, 0 12px 22px rgba(255,122,36,0.24);
+      line-height: 1.45;
+    }
+
+    .prompt-box {
+      background: #f4ffff;
+      border: 1px solid var(--line);
+      border-left: 6px solid var(--main);
+      padding: 18px 15px;
+      border-radius: 14px;
+      margin: 22px 0;
+      white-space: pre-wrap;
+      overflow-wrap: break-word;
+      font-size: 13px;
+      line-height: 1.75;
+      color: var(--text);
+    }
+
+    .locked {
+      background: var(--main-light);
+      text-align: center;
+      padding: 32px 18px;
+      border-radius: 20px;
+      margin: 34px 0 0;
+      color: var(--text-light);
+      border: 1px dashed var(--main);
+      font-size: 14px;
+    }
+
+    .locked strong {
+      display: block;
+      font-size: 18px;
+      color: var(--text);
+      margin-bottom: 10px;
+      line-height: 1.5;
+    }
+
+    @media (min-width: 768px) {
+      .lp-wrapper {
+        max-width: 760px;
+      }
+
+      .fv {
+        padding: 64px 36px 58px;
+      }
+
+      .fv h1 {
+        font-size: 40px;
+      }
+
+      .fv h1 span {
+        font-size: 46px;
+      }
+
+      .fv p {
+        font-size: 17px;
+      }
+
+      .intro {
+        padding: 46px 34px 28px;
+      }
+
+      .section {
+        padding: 30px 34px 54px;
+      }
+
+      .section-title {
+        padding: 30px 24px;
+      }
+
+      .section-title h2 {
+        font-size: 30px;
+      }
+
+      .content-card {
+        padding: 30px 28px;
+      }
+
+      .content-card p {
+        font-size: 16px;
+      }
+
+      .content-card h3 {
+        font-size: 22px;
+      }
+
+      .cta-button {
+        width: auto;
+        min-width: 460px;
+        font-size: 18px;
+        padding: 18px 28px;
+      }
+
+      .prompt-box {
+        font-size: 14px;
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="lp-wrapper">
+
+    <!-- ファーストビュー -->
+    <section class="fv">
+      <div class="label">本業を続けながらAIで副収入を得たい方へ</div>
+      <h1>
+        AI副収入ロードマップ<br>
+        <span>無料スタートガイド</span>
+      </h1>
+      <p>
+        AI初心者でも、忙しい会社員でも、<br>
+        自分に合ったAI活用の始め方がわかる
+      </p>
+    </section>
+
+    <!-- 導入 -->
+    <section class="intro">
+      <div class="content-card">
+        <p>
+          この「AI副収入ロードマップ スタートガイド」では、
+          本業を続けながらAIで副収入を目指すために、
+          今知っておくべきことをお伝えしていきます。
+        </p>
+        <p>
+          AIで収入の選択肢を増やしている人は、すでに動き始めています。
+        </p>
+        <p>
+          まだ多くの人が「何から始めればいいか分からない」と止まっている今こそ、
+          自分に合ったAI活用の第一歩を見つけていきましょう。
+        </p>
+      </div>
+    </section>
+
+    <!-- はじめに -->
+    <section class="section">
+      <div class="section-title">
+        <div class="small">はじめに</div>
+        <h2>AIを学びたいのに、<br>後回しになっていませんか？</h2>
+      </div>
+
+      <div class="content-card">
+        <p>
+          今、世の中では毎日のようにAIの話題が出ています。
+        </p>
+        <p>
+          「AIがすごい」<br>
+          「AIで仕事が効率化できる」<br>
+          「AI副業で収入を作れる」
+        </p>
+        <p>
+          こうした情報を目にする機会も増えてきました。
+        </p>
+        <p>
+          ただ一方で、実際にAIを副収入につなげられている人は、まだ一部です。
+        </p>
+        <p>
+          多くの方は、
+          「何から始めればいいか分からない」
+          「ChatGPTを触ったけど、収入につながるイメージが湧かない」
+          「本業が忙しくて、結局後回しになっている」
+          という状態で止まってしまっています。
+        </p>
+        <p>
+          AIで副収入を作るために大切なのは、
+          ただAIツールを触ることではありません。
+        </p>
+        <p>
+          <span class="highlight">自分の経験をどう活かすのか。</span><br>
+          <span class="highlight">誰に向けて、何を提供するのか。</span><br>
+          <span class="highlight">どの順番で行動するのか。</span>
+        </p>
+        <p>
+          ここを整理することが大切です。
+        </p>
+      </div>
+
+      <div class="toc">
+        <h3>目次</h3>
+
+        <div class="toc-item">
+          <strong>第1章</strong>
+          いま誰でも稼げるAI副業
+        </div>
+
+        <div class="toc-item">
+          <strong>第2章</strong>
+          ChatGPTで使える収益化プロンプト3選
+        </div>
+
+        <div class="toc-item">
+          <strong>第3章</strong>
+          AI副収入で大切なのは“知識”よりもロードマップ
+        </div>
+
+        <div class="toc-item">
+          <strong>第4章</strong>
+          AIで副収入につながる5つのパターン
+        </div>
+
+        <div class="toc-item">
+          <strong>第5章</strong>
+          本業と両立しながら収益化を目指す3STEP
+        </div>
+
+        <div class="toc-item">
+          <strong>最終章</strong>
+          あなた専用AI活用ロードマップの作り方
+        </div>
+      </div>
+    </section>
+
+    <!-- 第1章 -->
+    <section class="section">
+      <div class="section-title">
+        <div class="small">第1章</div>
+        <h2>いま誰でも稼げる<br>AI副業</h2>
+      </div>
+
+      <div class="content-card">
+        <p>
+          AI副業と聞くと、
+          「AIに詳しくないと稼げなさそう」
+          「プログラミングができないと難しそう」
+          「特別なスキルがある人だけができるもの」
+          と思う方も多いかもしれません。
+        </p>
+
+        <p>
+          しかし、今注目されているAI副業は、
+          必ずしも高度な専門知識やプログラミングスキルが必要なものばかりではありません。
+        </p>
+
+        <p>
+          むしろ、今一番現実的に収入につなげやすいのは、
+          <span class="highlight">今の仕事やこれまでの経験にAIを掛け合わせる副業</span>
+          です。
+        </p>
+
+        <p>
+          たとえば、会社員として事務経験がある方なら、AIを使った資料作成や業務効率化のサポート。
+          営業経験がある方なら、AIを使った提案文・セールス文・営業資料作成。
+          SNSを見るのが好きな方なら、AIを使った投稿作成やSNS運用サポート。
+        </p>
+
+        <p>
+          このように、AI副業は「ゼロから新しいスキルを身につける人」だけのものではありません。
+        </p>
+
+        <p>
+          むしろ、すでに自分の中にある経験や得意なことを、
+          AIによって効率化し、価値として提供しやすくするものです。
+        </p>
+      </div>
+
+      <div class="cta-area">
+        <p>
+          具体的にどうやって自分に合ったAI活用を見つけ、<br>
+          副収入につなげていくかは、<br>
+          「AI活用ロードマップ作成会」でお伝えします。
+        </p>
+        <a href="#apply" class="cta-button">
+          AI活用ロードマップ作成会に申し込む
+        </a>
+      </div>
+    </section>
+
+    <!-- 第2章 -->
+    <section class="section">
+      <div class="section-title">
+        <div class="small">第2章</div>
+        <h2>ChatGPTで使える<br>収益化プロンプト3選</h2>
+      </div>
+
+      <div class="content-card">
+        <p>
+          ここからは、ChatGPTを使って副収入につなげるための具体的なプロンプトを3つご紹介します。
+        </p>
+
+        <p>
+          初心者の方がまず使うなら、ChatGPTから始めるのがおすすめです。
+          なぜなら、ChatGPTは文章作成、アイデア出し、構成作成、画像生成の指示づくりなど、
+          幅広く活用できるからです。
+        </p>
+
+        <p>
+          今回は、本業を続けながら副収入を目指す方でも取り組みやすいように、以下の3つのプロンプトをご紹介します。
+        </p>
+
+        <p>
+          ・note作成プロンプト<br>
+          ・画像生成プロンプト<br>
+          ・ブログ執筆プロンプト
+        </p>
+
+        <h3>1. note作成プロンプト</h3>
+
+        <p>
+          noteは、自分の知識や経験を文章にして販売できるプラットフォームです。
+        </p>
+
+        <div class="prompt-box">
+📘 note作成プロンプト
+
+【目的】
+このプロンプトは、ChatGPTを使ってnote記事のテーマ、構成、本文のたたき台を作成するためのものです。
+
+【プロンプト本文】
+あなたは、有料noteの構成を熟知したプロの編集者兼ライターです。
+読者が「この内容なら読んでみたい」と思えるように、価値が伝わる構成と本文のたたき台を作成してください。
+
+【入力情報】
+・テーマ
+・想定読者
+・読者の悩み
+・ゴール
+・希望トーン
+
+【出力内容】
+① タイトル案 5つ
+② 記事のコンセプト
+③ 目次案
+④ 本文のたたき台
+⑤ 販売ページ用の紹介文
+⑥ SNS告知文
+
+【追加条件】
+・読者が「自分のことだ」と感じる導入にする
+・抽象論だけでなく、具体例を入れる
+・煽りすぎず、信頼感のある文章にする
+・最後に次の行動につながる一文を入れる
+        </div>
+
+        <h3>2. 画像生成プロンプト</h3>
+
+        <p>
+          画像生成AIを活用すると、イラスト、素材、バナー、note表紙、LINEスタンプなど、
+          さまざまな画像コンテンツを作ることができます。
+        </p>
+
+        <div class="prompt-box">
+🖼️ 画像生成プロンプト
+
+【目的】
+販売に使える画像テーマ、構図、生成指示を作成するためのプロンプトです。
+
+【入力情報】
+・販売目的
+・世界観・テイスト
+・ターゲット
+・画像比率
+・使用シーン
+
+【出力内容】
+① 画像テーマ案 5つ
+② 詳細構図
+③ 画像生成用プロンプト文
+④ 販売展開アイデア
+⑤ タイトル・説明文
+        </div>
+
+        <h3>3. ブログ執筆プロンプト</h3>
+
+        <p>
+          生成AIが特に得意な分野のひとつが、ライティングです。
+          ブログ記事、アフィリエイト記事、SEO記事、教育記事、サービス紹介記事など、
+          文章を使った収益化にはさまざまな方法があります。
+        </p>
+
+        <div class="prompt-box">
+✍️ ブログ執筆プロンプト
+
+【目的】
+SEOに強く、読者が最後まで読みやすく、収益化につなげやすいブログ記事を作成するためのプロンプトです。
+
+【入力情報】
+・記事タイトルまたはテーマ
+・読者ターゲット
+・読者の悩み
+・記事のゴール
+・トーン
+
+【出力内容】
+① SEOタイトル案 5つ
+② メタディスクリプション
+③ 記事構成
+④ 導入文
+⑤ 本文
+⑥ まとめ
+⑦ CTA文
+        </div>
+      </div>
+    </section>
+
+    <!-- 第3章 -->
+    <section class="section">
+      <div class="section-title">
+        <div class="small">第3章</div>
+        <h2>AI副収入で大切なのは<br>“知識”よりも“ロードマップ”</h2>
+      </div>
+
+      <div class="content-card">
+        <p>
+          AIで副収入を作るために、いきなり大量の知識を詰め込む必要はありません。
+        </p>
+
+        <p>
+          むしろ最初に必要なのは、
+          <span class="highlight">自分に合ったロードマップ</span>
+          です。
+        </p>
+
+        <p>
+          ロードマップがないまま学び始めると、
+          何から始めればいいか分からない、
+          情報を集めるだけで終わる、
+          ツールを触って満足してしまう、
+          という状態になりやすいです。
+        </p>
+
+        <p>
+          反対に、自分専用のロードマップがあれば、
+          今の自分に必要なAIスキルが分かり、
+          何を優先して学べばいいか分かり、
+          副収入につながる方向性が見えるようになります。
+        </p>
+
+        <p>
+          AI副収入は、知識量だけで決まるものではありません。
+          最初の設計で、その後の成果が大きく変わります。
+        </p>
+
+        <h3>同じAIを学ぶとしても、人によって進め方は違います</h3>
+
+        <p>
+          SNSが得意な人なら、AIを使って投稿作成やSNS運用サポートを目指すのが合っているかもしれません。
+        </p>
+
+        <p>
+          事務や資料作成の経験がある人なら、AIを使った資料作成代行や業務効率化サポートが向いているかもしれません。
+        </p>
+
+        <p>
+          文章を書くことに抵抗がない人なら、ブログ、note、メルマガ、LINE配信文などの作成に活かせるかもしれません。
+        </p>
+
+        <p>
+          つまり、「AIを学ぶ」といっても、全員が同じ道を進む必要はありません。
+        </p>
+
+        <p>
+          大切なのは、
+          <span class="highlight">自分の経験・使える時間・理想の収入・生活スタイルに合った道筋を作ること</span>
+          です。
+        </p>
+      </div>
+
+      <div class="cta-area" id="apply">
+        <p>
+          AIを学びたい気持ちはある。<br>
+          でも、何から始めればいいか分からない。<br>
+          そんな方は、まず一度、あなた専用の始め方を一緒に整理しましょう。
+        </p>
+        <a href="ここに申込URLを入れる" class="cta-button">
+          AI活用ロードマップ作成会の参加枠を確保する
+        </a>
+      </div>
+
+      <div class="locked">
+        <strong>第4章以降は、日程確定後に閲覧できます</strong>
+        「AI活用ロードマップ作成会」の日程が確定すると、続きの章をご覧いただけます。
+      </div>
+    </section>
+
+  </div>
+</body>
+</html>
